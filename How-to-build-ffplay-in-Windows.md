@@ -14,12 +14,12 @@ SDL 2.0.8
 Download from http://repo.msys2.org/distrib/x86_64/msys2-x86_64-20161025.exe and install it on a local path. I installed to c:\msys64.
 
 ### 3. Set up msys2
-Open shell by clicking c:\msys64\msys2_shell.cmd
-Install make by 'pacman -S make'
-Install gcc by 'pacman -S gcc'
-Install perl by 'pacman -S perl'
-Install diffutils by 'pacman -S diffutils'
-Download yasm from http://www.tortall.net/projects/yasm/releases/yasm-1.3.0-win64.exe and copy it to c:\msys64\usr\bin\**yasm.exe**
+* Open shell by clicking c:\msys64\msys2_shell.cmd
+* Install make by 'pacman -S make'
+* Install gcc by 'pacman -S gcc'
+* Install perl by 'pacman -S perl'
+* Install diffutils by 'pacman -S diffutils'
+* Download yasm from http://www.tortall.net/projects/yasm/releases/yasm-1.3.0-win64.exe and copy it to c:\msys64\usr\bin\**yasm.exe**
 
 ### 4. Download ffmpeg 3.4
 git clone or download ffmpeg 3.4 from https://github.com/ghostkim-sc/FFmpeg or https://github.com/FFmpeg/FFmpeg
