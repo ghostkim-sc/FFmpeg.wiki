@@ -34,8 +34,20 @@ git clone or download ffmpeg 3.4 from https://github.com/ghostkim-sc/FFmpeg or h
 * Here's an easy trick. Download & extract https://www.libsdl.org/release/SDL2-devel-2.0.8-mingw.tar.gz and then copy bin\sdl-config to c:\msys64\usr\bin.
 * Modify sdl-config as we want. <br>
 `prefix=/usr/local/x86_64-w64-mingw32` --> `prefix=/usr`<br>
-`--cflags) echo -I${prefix}/include/SDL2  -Dmain=SDL_main` --> `--cflags) echo -I${prefix}/include/SDL2`
-`--libs) echo -L${exec_prefix}/lib  -lmingw32 -lSDL2main -lSDL2  -mwindows` --> `--libs) echo -L${exec_prefix}/lib -lSDL2main -lSDL2  -mwindows`
+`--cflags) echo -I${prefix}/include/SDL2  -Dmain=SDL_main` --> `--cflags) echo -I${prefix}/include/SDL2`<br>
+`--libs) echo -L${exec_prefix}/lib  -lmingw32 -lSDL2main -lSDL2  -mwindows` --> <br>`--libs) echo -L${exec_prefix}/lib -lSDL2main -lSDL2  -mwindows`
+
+### 6. Let's build
+* Go to C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Visual Studio 2017\Visual Studio Tools\VC and run 'x64 Native Tools Command Prompt for VS 2017'. It will open a command prompt.
+* From that, run c:\msys64\msys2_shell.cmd. Then in the msys shell, I don't need to set VS's lib path. check by 'echo $LIBPATH'
+* Set PATH for VS's tools <br>
+  `$ export PATH=/c/Program\ Files\ \(x86\)/Microsoft\ Visual\ Studio/2017/Community/VC/Tools/MSVC/14.13.26128/bin/Hostx64/x64:$PATH`
+* Go to ffmpeg path
+* mkdir output. cd output.
+* ../configure --toolchain=msvc --prefix=../build
+* make -j 8
+* make install. <b>../build/bin should have ffplay.exe if you don't have any errors.
+
 
 
 
